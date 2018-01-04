@@ -4,7 +4,7 @@ Before writing any code, you must setup a new title on your service configuratio
 
 This section will walk through everything required to get a title configured on **[Windows Dev Center](https://dev.windows.com/)** (also know as Universal Dev Center (UDC)), a new project created, and preparing Xbox Live for testing.
 
-> Note: This section focus on configuring on Windows Dev Center. For developers who are using [Xbox Development Portal (XDP)](https://xdp.xboxlive.com/), please refer to **TODO**. 
+> Note: This section focus on configuring on Windows Dev Center. For developers who are using [Xbox Development Portal (XDP)](https://xdp.xboxlive.com/), please refer to [GDNP](http://developer.xboxlive.com) and [UWP - Xbox Live Programming Guide](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/blob/master/Documents/UWP-Xbox_Live_Programming_Guide_20170415.pdf).
 
 ## The Creators Program
 If you are part of the Xbox Live Creators Program, please follow the steps in [Create a new Xbox Live Creators Program title and publish to the test environment](https://docs.microsoft.com/windows/uwp/xbox-live/get-started-with-creators/create-and-test-a-new-creators-title).
@@ -32,7 +32,7 @@ When you click the **Xbox Live** link under **Services**, you will be able to se
 
 ![ID@Xbox configuration page](images/udc_id@xbox.png)
 
-If not, please contact **TODO** with your **Store ID**, you can find the Store ID at **App management** > **App identity** > **Store ID**.
+If not, please contact **Microsoft** with your **Store ID**, you can find the Store ID at **App management** > **App identity** > **Store ID**.
 
 ### Test Xbox Live service configuration in your game
 When you make changes to the Xbox Live configuration for your game, you need to publish the changes to a specific environment before they are picked up by the rest of Xbox Live and can be seen by your game.

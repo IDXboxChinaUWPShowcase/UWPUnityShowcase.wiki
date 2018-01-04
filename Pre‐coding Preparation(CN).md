@@ -4,7 +4,7 @@
 
 本节将介绍在 **[Windows Dev Center](http://dev.windows.com/)** (也被称为 Universal Dev Center (UDC)) 上配置主题作品、创建新项目以及测试 Xbox Live 功能所需的全部内容。
 
-> 备注: 本节重点介绍在 Windows Dev Center 上进行配置。对于使用 [Xbox Development Portal (XDP)](http://xdp.xboxlive.com/) 的开发人员，请参阅 **TODO**。
+> 备注: 本节重点介绍在 Windows Dev Center 上进行配置。对于使用 [Xbox Development Portal (XDP)](http://xdp.xboxlive.com/) 的开发人员，请参阅 [GDNP](http://developer.xboxlive.com) 和 [UWP - Xbox Live 开发指南](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/blob/master/Documents/UWP-Xbox_Live_Programming_Guide_20170415.pdf).。
 
 ## The Creators Program
 如果您是 Xbox Live Creators Program 的成员，请按照 [Create a new Xbox Live Creators Program title and publish to the test environment](https://docs.microsoft.com/zh-cn/windows/uwp/xbox-live/get-started-with-creators/create-and-test-a-new-creators-title) 中的步骤操作。
@@ -32,7 +32,7 @@
 
 ![ID@Xbox configuration page](images/udc_id@xbox.png)
 
-如果没有，请联系 **TODO** ，提供您的 **Store ID**，您可以在  **App management** > **App identity** > **Store ID** 下找到您的 Store ID。
+如果没有，请联系 **Microsoft联系人** ，提供您的 **Store ID**，您可以在  **App management** > **App identity** > **Store ID** 下找到您的 Store ID。
 
 ### 在游戏中测试 Xbox Live 服务配置
 当您对游戏的Xbox Live配置进行更改时，您需要先将这些更改发布到特定的环境，然后才能被 Xbox Live 使用，并能够在您的游戏中看到变化。
