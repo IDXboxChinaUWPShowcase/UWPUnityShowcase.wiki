@@ -20,4 +20,4 @@
     * **Libs** 存放 Microsoft Xbox Live Service API (XSAPI) 类库。
     * **Prefabs** 包含许多实现了 Xbox Live 功能的 [Unity prefab](https://docs.unity3d.com/Manual/Prefabs.html) 对象。
     * **Scripts** 包含所有在 prefabs 中真正调用 Xbox Live APIs 的代码文件。这里是了解如何正确地调用 Xbox Live APIs的好地方。
-    * **Tools/AssociationWizard** 包含 Xbox Live Association Wizard，利用它可以直接在 Unity 中从 [Windows Dev Center] 上拉取应用配置信息。
+    * **Tools/AssociationWizard** 包含 Xbox Live Association Wizard，利用它可以直接在 Unity 中从 [Windows Dev Center](https://developer.microsoft.com/windows) 上拉取应用配置信息。
