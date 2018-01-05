@@ -15,9 +15,9 @@ You will need the following before you can use Xbox Live in Unity:
 ## Import the Unity plugin
 To import the plugin into your new or existing Unity project, follow these steps:
 
-1. Navigate to the Xbox Live Unity Plugin [**release tab**](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/releases).
-2. Download **XboxLive.unitypackage**.
-3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **XboxLive.unitypackage**.
+1. Navigate to the Xbox Live Unity Plugin [**LINK**](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Plugin).
+2. Download **XSAPI-Unity-Plugin-<version>.unitypackage**.
+3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **XSAPI-Unity-Plugin-<version>.unitypackage**.
 
 ## Set Visual Studio as the IDE in Unity
 Visual Studio is required to build a [Universal Windows Platform (UWP)](https://docs.microsoft.com/windows/uwp/get-started/whats-a-uwp) game. You can set your IDE in Unity to Visual Studio by going into **Edit** > **Preferences** > **External Tools** and setting the **External Script Editor** to **Visual Studio**.

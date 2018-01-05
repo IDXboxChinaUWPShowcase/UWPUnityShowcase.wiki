@@ -15,9 +15,9 @@
 ## 导入 Unity 插件
 您需要按照以下步骤来将插件引入到您的 Unity 项目中:
 
-1. 导航至 Unity 插件[发布页面](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/releases)。
-2. 下载 **XboxLive.unitypackage**。
-3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **XboxLive.unitypackage**。
+1. 导航至 Unity 插件[链接](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Plugin)。
+2. 下载 **XSAPI-Unity-Plugin-<version>.unitypackage**。
+3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **XSAPI-Unity-Plugin-<version>.unitypackage**。
 
 ## 将Visual Studio设置为 Unity 的编辑器
 为了生成 [Universal Windows Platform (UWP)](https://docs.microsoft.com/zh-cn/windows/uwp/get-started/whats-a-uwp) 游戏，Visual Studio 是必须的。您可以通过选择 **Edit** > **Preferences** > **External Tools** 并将 **External Script Editor** 设置为 **Visual Studio** 来将您的 Unity 编辑器设置为 Visual Studio。
