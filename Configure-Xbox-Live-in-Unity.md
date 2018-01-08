@@ -1,4 +1,4 @@
-This topic will go through the process of setting up the Xbox Live plugin in Unity.
+This topic will go through the process of setting up the Xbox Live assets in Unity.
 
 ## Prerequisites
 You will need the following before you can use Xbox Live in Unity:
@@ -12,12 +12,12 @@ You will need the following before you can use Xbox Live in Unity:
 
    > If using IL2CPP in Unity, also select the **Desktop development with C++** workload.
 
-## Import the Unity plugin
-To import the plugin into your new or existing Unity project, follow these steps:
+## Import the Unity Assets
+To import the Assets into your new or existing Unity project, follow these steps:
 
-1. Navigate to the Xbox Live Unity Plugin [**LINK**](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Plugin).
-2. Download **XSAPI-Unity-Plugin-<version>.unitypackage**.
-3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **XSAPI-Unity-Plugin-<version>.unitypackage**.
+1. Navigate to the Xbox Live Unity Assets [**LINK**](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Assets).
+2. Download **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**.
+3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**.
 
 ## Set Visual Studio as the IDE in Unity
 Visual Studio is required to build a [Universal Windows Platform (UWP)](https://docs.microsoft.com/windows/uwp/get-started/whats-a-uwp) game. You can set your IDE in Unity to Visual Studio by going into **Edit** > **Preferences** > **External Tools** and setting the **External Script Editor** to **Visual Studio**.
@@ -67,6 +67,6 @@ If you enabled **script debugging** when you built the UWP solution from Unity, 
 > Note: Make sure that you are signing into Xbox Live with an authorized test account. These account can be found at [Xbox test accounts](https://developer.microsoft.com/xboxtestaccounts).
 
 ## Try out the examples
-You're all set to start using Xbox Live in your Unity project! Try opening scenes in the **Xbox Live/Examples** folder to see the plugin in action, and for examples of how to use the functionality yourself.
+You're all set to start using Xbox Live in your Unity project! Try opening scenes in the **Xbox Live/Examples** folder to see the xbox live assets in action, and for examples of how to use the functionality yourself.
 
 Try the **SignInAndProfile** scene for signing into your Xbox Account, the **Leaderboard** scene for creating a leaderboard, and the **UpdateStat** scene for displaying and updating stats.

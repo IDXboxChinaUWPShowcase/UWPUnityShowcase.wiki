@@ -1,4 +1,4 @@
-这篇文章将会通览在 Unity 中设置 Xbox Live plugin 的详细流程。
+这篇文章将会通览在 Unity 中设置 Xbox Live 资源的详细流程。
 
 ## 前提
 为了能在 Unity 中使用 Xbox Live，您将需要以下准备:
@@ -12,12 +12,12 @@
 
    > 如果您在 Unity 中使用 IL2CPP，您还需要安装 **Desktop development with C++** 组件。
 
-## 导入 Unity 插件
-您需要按照以下步骤来将插件引入到您的 Unity 项目中:
+## 导入 Unity 资源
+您需要按照以下步骤来将资源引入到您的 Unity 项目中:
 
-1. 导航至 Unity 插件[链接](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Plugin)。
-2. 下载 **XSAPI-Unity-Plugin-<version>.unitypackage**。
-3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **XSAPI-Unity-Plugin-<version>.unitypackage**。
+1. 导航至 Unity 资源[链接](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Assets)。
+2. 下载 **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**。
+3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**。
 
 ## 将Visual Studio设置为 Unity 的编辑器
 为了生成 [Universal Windows Platform (UWP)](https://docs.microsoft.com/zh-cn/windows/uwp/get-started/whats-a-uwp) 游戏，Visual Studio 是必须的。您可以通过选择 **Edit** > **Preferences** > **External Tools** 并将 **External Script Editor** 设置为 **Visual Studio** 来将您的 Unity 编辑器设置为 Visual Studio。
@@ -67,6 +67,6 @@
 > 备注: 请确保您是使用的认证的测试账号来登录到Xbox Live的。这些账号可以在 [Xbox test accounts](https://developer.microsoft.com/xboxtestaccounts) 被找到。
 
 ## 测试项目
-您已经做好了在您的 Unity 项目中使用 Xbox Live 的全部工作！请尝试打开 **Xbox Live / Examples** 文件夹中的场景以查看该插件，以及如何自己使用这些功能。
+您已经做好了在您的 Unity 项目中使用 Xbox Live 的全部工作！请尝试打开 **Xbox Live / Examples** 文件夹中的场景以查看Xbox Live资源，以及如何自己使用这些功能。
 
 尝试 **SignInAndProfile** 场景来登陆您的 Xbox 账号，**Leaderboard** 场景来生成排行榜，或者 **UpdateStat** 场景来展示并更新统计数据。
