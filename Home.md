@@ -1,17 +1,19 @@
-Welcome to the XSAPI Unity Plugin wiki!
+Welcome to the Partner Unity UWP Sample Assets wiki!
 
-This plugin is based on [xbox-live-unity-plugin](https://github.com/Microsoft/xbox-live-unity-plugin) to support [Creators Program](https://www.xbox.com/developers/creators-program/) and **[ID@Xbox](https://www.xbox.com/developers/id)** program.
+Firstly, please note that **the official Unity plugin for ID@Xbox developers** that linked to [here](https://docs.microsoft.com/en-us/windows/uwp/xbox-live/get-started-with-partner/partner-unity-uwp-il2cpp) in **Step 6**. 
 
-In this plugin, we used [xbox-live-api](https://github.com/Microsoft/xbox-live-api) instead of the original Xbox Live libraries (e.g. Microsoft.Xbox.Services.*.CSharp.dll), so that we can use achievements and some other features that is not supported in Xbox Live Creators Program. However, as we used WinRT APIs, there will be no placeholder data when playing in the editor.
+The code logic of this sample assets is based on [xbox-live-unity-plugin](https://github.com/Microsoft/xbox-live-unity-plugin) to support [Creators Program](https://www.xbox.com/en-US/developers/creators-program/) and **[ID@XBOX Program Partner](https://www.xbox.com/en-US/developers/id)**. Most API surfaces are remained the same.
 
-This plugin is still under developing. For now, it only demonstrates SignIn and Profile, Stats, Leaderboards and Achievements. Developers can refer to this plugin and develop your own implementation.
+In this assets, we used [xbox-live-api](https://github.com/Microsoft/xbox-live-api) instead of the original Xbox Live libraries (e.g. Microsoft.Xbox.Services.UWP.CSharp.dll), so that we can use achievements and some other features that is not supported in Xbox Live Creators Program. However, as we used WinRT APIs, there will be no placeholder data when playing in the editor.
 
-## Unity plugin file structure
+This sample assets is still under developing. For now, it only demonstrates SignIn and Profile, Stats, Leaderboards and Achievements. Developers can refer to this sample assets and develop your own implementation.
 
-The Unity Plugin is broken into the following parts:
+## Unity Assets file structure
+
+The Unity Assets is broken into the following parts:
 
 * **Assets** contains the Unity project content.
-  * **Xbox Live** contains the actual plugin assets that are included in the published `.unitypackage`.
+  * **Xbox Live** contains the actual assets that are included in the published `.unitypackage`.
     * **Editor** contains scripts that provide the basic Unity configuration UI and processes the projects during build.
     * **Examples** contains a set of simple scene files that show how to use the various prefabs and connect them together. For how to use these scenes, please refer to [Develop in Unity](https://docs.microsoft.com/zh-cn/windows/uwp/xbox-live/get-started-with-creators/develop-creators-title-with-unity).
 

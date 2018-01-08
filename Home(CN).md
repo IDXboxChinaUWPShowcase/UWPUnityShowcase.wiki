@@ -1,14 +1,16 @@
-﻿欢迎来到 XSAPI Unity Plugin wiki!
+﻿欢迎来到 Partner Unity UWP 示例资源 wiki!
 
-此插件基于 [xbox-live-unity-plugin](https://github.com/Microsoft/xbox-live-unity-plugin)，支持 [Creators Program](https://www.xbox.com/zh-cn/developers/creators-program/)和 [ID@Xbox](https://www.xbox.com/zh-cn/developers/id)计划。大部分的API和都原来保持了一致。
+首先，请注意**对于ID@XBOX合作商的微软Xbox Live Service官方Unity插件**请见[此文](https://docs.microsoft.com/zh-cn/windows/uwp/xbox-live/get-started-with-partner/partner-unity-uwp-il2cpp) **第六步**。
 
-在此插件中, 我们用 [xbox-live-api](https://github.com/Microsoft/xbox-live-api) 替代了原来的 Xbox Live 类库（如 Microsoft.Xbox.Services.*.CSharp.dll），这样一来我们就能够使用成就系统和一些 Xbox Live Creators Program 并不支持的功能了。但是，由于我们使用的是 WinRT APIs，所以在 editor 中运行时，占位数据会缺失（并不影响真正的使用）。
+此资源的代码逻辑基于 [xbox-live-unity-plugin](https://github.com/Microsoft/xbox-live-unity-plugin)，支持 [Creators Program](https://www.xbox.com/zh-cn/developers/creators-program/)和 [ID@XBOX](https://www.xbox.com/zh-cn/developers/id)计划。大部分的API和都原来保持了一致。
 
-这个插件仍在开发中。现在，它仅仅展示了登录和显示用户资料、统计数据、排行榜和成就功能。开发者们可以通过参考本插件来开发自己的功能。
+在此资源中, 我们用 [xbox-live-api](https://github.com/Microsoft/xbox-live-api) 替代了原来的 Xbox Live 类库（如 Microsoft.Xbox.Services.*.CSharp.dll），这样一来我们就能够使用成就系统和一些 Xbox Live Creators Program 并不支持的功能了。但是，由于我们使用的是 WinRT APIs，所以在 editor 中运行时，占位数据会缺失（并不影响真正的使用）。
 
-## Unity 插件文件结构
+这个示例资源仍在开发中。现在，它仅仅展示了登录和显示用户资料、统计数据、排行榜和成就功能。开发者们可以通过参考本示例资源来开发自己的功能实现。
 
-本插件包含以下部分:
+## Unity 资源文件结构
+
+本资源包含以下部分:
 
 * **Assets** 包含 Unity 项目内容。
   * **Xbox Live** 包含发布到 `.unitypackage`中的所有资源。
