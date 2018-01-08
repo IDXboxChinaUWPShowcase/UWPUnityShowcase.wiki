@@ -16,8 +16,8 @@
 您需要按照以下步骤来将资源引入到您的 Unity 项目中:
 
 1. 导航至 Unity 资源[链接](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Assets)。
-2. 下载 **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**。
-3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**。
+2. 下载 **Partner_Unity_UWP_Sample_Assets_&lt;version&gt;.unitypackage**。
+3. 在 Unity 中，点击 **Assets** > **Import Package** > **Custom Package** 并且选择 **Partner_Unity_UWP_Sample_Assets_&lt;version&gt;.unitypackage**。
 
 ## 将Visual Studio设置为 Unity 的编辑器
 为了生成 [Universal Windows Platform (UWP)](https://docs.microsoft.com/zh-cn/windows/uwp/get-started/whats-a-uwp) 游戏，Visual Studio 是必须的。您可以通过选择 **Edit** > **Preferences** > **External Tools** 并将 **External Script Editor** 设置为 **Visual Studio** 来将您的 Unity 编辑器设置为 Visual Studio。

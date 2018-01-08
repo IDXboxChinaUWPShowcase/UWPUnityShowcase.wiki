@@ -16,8 +16,8 @@ You will need the following before you can use Xbox Live in Unity:
 To import the Assets into your new or existing Unity project, follow these steps:
 
 1. Navigate to the Xbox Live Unity Assets [**LINK**](https://github.com/IDXboxChinaUWPShowcase/UWPUnityShowcase/tree/master/Assets).
-2. Download **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**.
-3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **Partner_Unity_UWP_Sample_Assets_<version>.unitypackage**.
+2. Download **Partner_Unity_UWP_Sample_Assets_&lt;version&gt;.unitypackage**.
+3. In Unity, click **Assets** > **Import Package** > **Custom Package** and navigate to **Partner_Unity_UWP_Sample_Assets_&lt;version&gt;.unitypackage**.
 
 ## Set Visual Studio as the IDE in Unity
 Visual Studio is required to build a [Universal Windows Platform (UWP)](https://docs.microsoft.com/windows/uwp/get-started/whats-a-uwp) game. You can set your IDE in Unity to Visual Studio by going into **Edit** > **Preferences** > **External Tools** and setting the **External Script Editor** to **Visual Studio**.
